@@ -1,5 +1,3 @@
-Welcome to the godot-FirstPersonStarter wiki!
-
 # Here are some Frequently Asked Questions!
 
 ***
